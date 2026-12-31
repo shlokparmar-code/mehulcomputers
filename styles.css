@@ -186,3 +186,8 @@ footer{background:var(--sky);color:var(--ink);border-top:4px solid var(--blush)}
   .top-actions .wa span{display:inline}
   .brand img{height:50px}
 }
+
+/* ===== Yellow header ===== */
+.top{background:var(--yellow);border-bottom:0}
+.top .btn.call{background:#fff}
+@media(min-width:1150px){.top nav a:hover,.top nav a:active,.top nav a.current{background:#fff}}
