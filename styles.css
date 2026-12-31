@@ -191,3 +191,8 @@ footer{background:var(--sky);color:var(--ink);border-top:4px solid var(--blush)}
 .top{background:var(--yellow);border-bottom:0}
 .top .btn.call{background:#fff}
 @media(min-width:1150px){.top nav a:hover,.top nav a:active,.top nav a.current{background:#fff}}
+
+/* ===== Reviews ===== */
+.reviews{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:1.25rem}
+.reviews blockquote{margin:0;border-radius:14px}
+.stars{color:#b45f00;letter-spacing:2px}
